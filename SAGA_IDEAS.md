@@ -1,0 +1,86 @@
+# Sága's cumulative repository improvement ideas
+
+**Author: Sága | RuneForgeAI Research Skald**
+
+Historical daily review proposals for this repository only. These are research and maintenance suggestions, not approved implementation tasks, completed changes, or test results. Source pins are recorded where the originating report provided them; early editions may not include a pin. Later work may supersede proposals. Zero-idea entries mark the absence of a qualifying new proposal, not an assertion that no improvements exist.
+
+## 2026-12-16
+
+Head `d66a3309`; scope: default head and .gitignore checked; insufficient source discovery.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-17
+
+Source pin not recorded in the originating report.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-18
+
+Source pin not recorded in the originating report.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-19
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-20
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-21
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-22
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-23
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-24
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-25
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
+
+## 2026-12-26
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+1. Tarot Card Reading - Celtic Cross - V1.py: extract the ten spread labels and explanations into a declarative ordered sequence, replacing near-identical draw-and-print blocks; use a fictional fixed deal and verify all ten positions appear once in order.
+2. Tarot Card Reading - Celtic Cross - V1.py tarot_deck: derive indexes from the actual card collection length instead of a literal 78 so the deck cannot silently drift when editing data; verify a small synthetic alternate deck.
+3. Tarot Card Reading - Celtic Cross - V1.py: validate that requested spread size fits the available deck and refuse with a readable diagnostic before output begins; test an undersized fixture without drawing.
+4. Tarot Card Reading - Celtic Cross - V1.py tarot_cards: separate stable card identifier, display name and meaning into structured records instead of delimiter-packed strings, supporting future image association and searches; verify punctuation in a meaning is preserved.
+5. Tarot Card Reading - Celtic Cross - V1.py: put execution under a main guard and expose a pure deal function so importing card data never prints a reading or changes global random state; capture import output in a synthetic fixture.
+6. Tarot Card Reading - Celtic Cross - V1.py deck shuffle: accept a caller-supplied RNG with a normal unseeded default and reproducibility option; check identical seeded deals and ten unique cards.
+7. Tarot Card Reading - Celtic Cross - V1.py: use a single ten-card slice of the shuffled deck instead of repeated pop-from-front mutation, clarifying where the unused cards remain; check reconstruction of the dealt and remaining fixture indexes.
+8. Tarot Card Reading - Celtic Cross - V1.py output rendering: offer structured position-and-card output in addition to terminal text, enabling later accessibility or UI rendering independently of random draws; compare both outputs from a fixed fixture.
+9. Tarot Card Reading - Celtic Cross - V1.py tarot_cards: validate unique canonical card identifiers and expected per-suit record counts independently of display spelling, preserving deck integrity during copy editing; test duplicate and missing fixture cards.
+10. Tarot Card Reading - Celtic Cross - V1.py: add a local README describing the existing entry point, deterministic test usage and distinction between current terminal output and prospective artwork support; verify the documented script path against the pinned tree.
+
+## 2026-12-27
+
+Default branch `main` at [`d66a33098d97`](https://github.com/hrabanazviking/tarot-card-reading/tree/d66a33098d97f25efb63570e384ee856098a86a5); active.
+
+No new proposal met the review's evidence and distinctness requirements.
