@@ -104,3 +104,32 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Single Python
 No new, sufficiently grounded distinct proposal identified within today's reviewed scope.
 
 Limitations: Previous proposals already cover inspected script’s core design; no new qualifying idea without padding.
+
+
+## 2026-12-30
+
+Default branch `main` at [`5adad83c1fea`](https://github.com/hrabanazviking/tarot-card-reading/tree/5adad83c1fea3115e4343ddbfa0dba63418d7db2); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static source sampling at verified default commit: Tarot Card Reading - Celtic Cross - V1.py, Tarot Card Reading - Version 1.9999 alpha - broken. Cumulative SAGA_IDEAS.md read and compared, including prior dated sections. No execution or exhaustive audit.
+
+1. **Tarot Card Reading - Version 1.9999 alpha - broken tarot_pictures** — Add a manifest validator checking every card index maps to exactly one local image filename, with missing images reported
+   - Payoff: Identify artwork completeness without affecting text reading
+   - Check: Synthetic missing image and extra card fixture
+2. **Tarot Card Reading - Version 1.9999 alpha - broken commented image display blocks** — Define an optional image adapter which can fail independently while text draw remains visible
+   - Payoff: Keep historic alpha experiment usable without GUI
+   - Check: Stub display failure leaves text output intact
+3. **Tarot Card Reading - Version 1.9999 alpha - broken commented PIL and matplotlib imports** — Separate optional backend selection and capability check from the alpha's core deck logic
+   - Payoff: Avoid required heavy dependencies for text mode
+   - Check: Run planned import check with neither GUI library
+4. **Tarot Card Reading - Version 1.9999 alpha - broken first card display block** — Use a single image display function shared across spread positions, fed explicit card index
+   - Payoff: Avoid divergent behavior between ten repetitive sections
+   - Check: Fake display records each selected index
+5. **Tarot Card Reading - Version 1.9999 alpha - broken tarot_pictures** — Resolve relative artwork paths from a declared artwork root rather than working directory
+   - Payoff: Portable launch from other folders
+   - Check: Fixture uses arbitrary working directory
+6. **Tarot Card Reading - Version 1.9999 alpha - broken alpha file** — Retain the original historical broken artifact and put any runnable reconstruction in separately named version with documented scope
+   - Payoff: Preserve learning provenance
+   - Check: Compare original hash and independently verify new file
+
+Coverage note: Only 6 distinct evidence-grounded proposals; no padding.
+
