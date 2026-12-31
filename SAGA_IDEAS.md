@@ -133,3 +133,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static source
 
 Coverage note: Only 6 distinct evidence-grounded proposals; no padding.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`0912aece1b3f`](https://github.com/hrabanazviking/tarot-card-reading/tree/0912aece1b3f50540c6562193763f394b67932e4); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **Tarot Card Reading - Celtic Cross - V1.py tarot_cards** — Add a separate editorial spelling errata annotation keyed to card names, rather than silently changing historic text.
+   - Payoff: Keep original learner artifact intact while offering corrected reading.
+   - Check: Check two annotated cards and unchanged original hash.
+2. **Tarot Card Reading - Celtic Cross - V1.py print blocks** — Introduce a configurable compact display mode that omits repeated explanatory descriptions without changing labels or cards.
+   - Payoff: Shorter accessible output for repeat readers.
+   - Check: Fixed synthetic deal compares compact and full card order.
+3. **Tarot Card Reading - Celtic Cross - V1.py tenth_card** — Include an optional printed summary of remaining card count at the end of the reading.
+   - Payoff: Makes draw consumption observable to learners.
+   - Check: Ten-card fixture checks count against original deck size.
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
